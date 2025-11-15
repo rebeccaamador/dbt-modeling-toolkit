@@ -1,0 +1,10 @@
+# Core dependencies
+snowflake-connector-python>=3.0.0
+pyyaml>=6.0
+
+# Optional but recommended
+python-dotenv>=1.0.0
+
+# Development (optional)
+# sqlfluff>=2.0.0  # For SQL formatting in step3_dbt_s3_sink.py
+
